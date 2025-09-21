@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+
+        <!-- Top-level tab -->
+        <tab id="ghostfrog" translate="label" sortOrder="999">
+            <label>GhostFrog</label>
+        </tab>
+
+        <!-- Hub section -->
+        <section id="gf" translate="label" sortOrder="500"
+                 showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>GhostFrog</label>
+
+            <!-- Assign to GhostFrog tab -->
+            <tab>ghostfrog</tab>
+
+            <!-- Must match ACL resource -->
+            <resource>GhostFrog_Hub::config</resource>
+
+            <!-- Common group that all extensions can add fields to -->
+            <group id="gf_hub" translate="label" sortOrder="10"
+                   showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>GhostFrog Hub</label>
+            </group>
+        </section>
+    </system>
+</config>

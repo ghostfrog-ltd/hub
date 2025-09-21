@@ -1,0 +1,43 @@
+// The admin menu item gets a class based on the menu id: GhostFrog_Hub::hub -> item-ghostfrog-hub-hub
+// (Magento lowercases and replaces '::' with '-')
+
+.admin__menu .item-ghostfrog-hub-hub > a:before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  //background: url('../images/frog.svg') no-repeat center center;
+  background-size: 20px 20px;
+  opacity: .9;
+}
+
+// Menu ID = GhostFrog_Hub::hub → CSS class = .item-ghostfrog-hub-hub
+.admin__menu .item-ghostfrog-hub-hub > a:before {
+  content: "🐸"; // Unicode emoji
+  font-size: 18px;
+  margin-right: 6px;
+  line-height: 1;
+}
+
+/* Top-level Hub menu icon */
+.admin__menu .item-ghostfrog-hub-hub > a:before {
+  content: "🐸";
+  font-size: 18px;
+  margin-right: 6px;
+  line-height: 1;
+}
+
+/* Any child item under GhostFrog Hub inherits the frog */
+.admin__menu .item-ghostfrog-hub-hub .submenu a:before {
+  content: "🐸";
+  font-size: 16px;   /* a touch smaller for sub-items */
+  margin-right: 6px;
+  line-height: 1;
+}
+
+/* Put a frog before the group legend titled "GhostFrog Hub" on config pages */
+.admin__fieldset-legend span:contains('GhostFrog Hub')::before {
+  content: "🐸";
+  margin-right: 6px;
+}
