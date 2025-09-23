@@ -6,8 +6,17 @@
         <add id="GhostFrog_Hub::hub"
              title="GhostFrog Extensions"
              module="GhostFrog_Hub"
-             sortOrder="999"
+             sortOrder="50"
              resource="GhostFrog_Hub::hub" />
         <!-- Children from other modules will attach here using parent="GhostFrog_Hub::hub" -->
+
+        <!-- About link -->
+        <add id="GhostFrog_Hub::about"
+             title="About"
+             module="GhostFrog_Hub"
+             sortOrder="10"
+             parent="GhostFrog_Hub::hub"
+             action="admin/system_config/edit/section/gf"
+             resource="GhostFrog_Hub::config"/>
     </menu>
 </config>

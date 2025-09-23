@@ -1,16 +1,20 @@
 {
     "name": "ghostfrog/module-hub",
-    "description": "Hub",
+    "description": "GhostFrog Hub adds a centralized admin configuration tab for GhostFrog extensions in Magento 2.",
     "type": "magento2-module",
-    "license": "GPL-3.0",
+    "version": "1.0.0",
+    "license": "proprietary",
     "authors": [
         {
             "name": "GhostFrog",
             "email": "info@ghostfrog.co.uk"
         }
     ],
-    "minimum-stability": "dev",
-    "require": {},
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.1",
+        "magento/framework": "103.*"
+    },
     "autoload": {
         "files": [
             "registration.php"

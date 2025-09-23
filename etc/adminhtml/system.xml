@@ -3,27 +3,23 @@
         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
 
-        <!-- Top-level tab -->
-        <tab id="ghostfrog" translate="label" sortOrder="999">
+        <tab id="ghostfrog" translate="label" sortOrder="999" class="gf">
             <label>GhostFrog</label>
         </tab>
 
-        <!-- Hub section -->
-        <section id="gf" translate="label" sortOrder="500"
-                 showInDefault="1" showInWebsite="1" showInStore="1">
-            <label>GhostFrog</label>
-
-            <!-- Assign to GhostFrog tab -->
+        <section id="gf" translate="label" sortOrder="500" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>About</label>
             <tab>ghostfrog</tab>
-
-            <!-- Must match ACL resource -->
             <resource>GhostFrog_Hub::config</resource>
 
-            <!-- Common group that all extensions can add fields to -->
-            <group id="gf_hub" translate="label" sortOrder="10"
-                   showInDefault="1" showInWebsite="1" showInStore="1">
-                <label>GhostFrog Hub</label>
+            <group id="about" translate="label" sortOrder="999" showInDefault="1" showInWebsite="0" showInStore="0">
+                <label>Help and Support</label>
+                <field id="info" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                    <label>Contact</label>
+                    <frontend_model>GhostFrog\Hub\Block\Adminhtml\System\Config\Info</frontend_model>
+                </field>
             </group>
         </section>
+
     </system>
 </config>
